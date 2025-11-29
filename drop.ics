@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Danielli Eggeria Noir//Release Timer//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:danielli-eggeria-drop-2026
+DTSTAMP:20240201T120000Z
+DTSTART:20260407T160000Z
+SUMMARY:Danielli Eggeria Noir – Limited Drop Release
+DESCRIPTION:Der exklusive Release der neuen Danielli Eggeria Noir Kollektion startet jetzt!
+END:VEVENT
+END:VCALENDAR

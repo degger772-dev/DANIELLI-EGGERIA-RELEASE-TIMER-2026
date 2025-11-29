@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Kalender</title>
+<script>
+    const isAndroid = /Android/i.test(navigator.userAgent);
+
+    const ics = "https://danielli-eggeria-release-timer-2026.netlify.app/drop.ics";
+
+    const googleCal =
+        "https://calendar.google.com/calendar/u/0/r/eventedit?text=Danielli+Eggeria+Noir+Release&dates=20260407T160000Z/20260407T160000Z&details=Exklusiver+Release+der+Kollektion";
+
+    if (isAndroid) {
+        window.location.href = googleCal;
+    } else {
+        window.location.href = ics;
+    }
+</script>
+</head>
+<body>
+</body>
+</html>
